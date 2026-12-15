@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+}
+
+body{
+    margin: 0;
+    background-color: #1a1d23;
+    font-family: var(--font-sans);
+}
